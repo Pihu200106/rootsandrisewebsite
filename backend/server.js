@@ -1,21 +1,19 @@
 const express = require("express");
 const app = express();
-require("dotenv").config();
-const mongoose = require("mongoose");
+const cors = require("cors");
+const path = require("path");
 
-// Body parser
+// Middleware
 app.use(express.json());
+app.use(cors({ origin: "http://localhost:3000", credentials: true }));
+app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
-// Connect MongoDB
-mongoose.connect(process.env.MONGO_URI)
-  .then(() => console.log("MongoDB connected"))
-  .catch(err => console.log("MongoDB connection error:", err)); // <-- remove any "node server.js" after this line
+// Routes
+const authRoutes = require("./routes/auth");
+const sellerRoutes = require("./routes/seller");
 
-// Import auth routes
-const authRoutes = require("./routes/auth"); // make sure path is correct
-
-// Mount routes
 app.use("/api/auth", authRoutes);
+app.use("/api/seller", sellerRoutes);
 
 // Start server
 const PORT = process.env.PORT || 5000;

@@ -1,0 +1,7 @@
+id,sellerId,name,price,description,imageUrl
+101,1,Handmade Vase,1200,A beautiful ceramic vase.,/uploads/vase.jpg
+102,1,Knitted Scarf,800,Warm wool scarf.,/uploads/scarf.jpg
+103,2,Organic Soap Bar,250,Natural soap with herbs.,/uploads/soap.jpg
+104,2,Essential Oil Set,1500,Relaxing oils.,/uploads/oils.jpg
+105,3,Wooden Sculpture,3000,Hand-carved sculpture.,/uploads/sculpture.jpg
+106,3,Wall Hanging,1800,Decorative wall hanging.,/uploads/wall.jpg

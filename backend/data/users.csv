@@ -1,0 +1,4 @@
+id,role,name,phone,business,email,password
+1,seller,Alice,9876543210,Handmade Crafts,alice@example.com,newalice123
+2,seller,Bob,9123456780,Organic Soaps,bob@example.com,newbob123
+3,seller,Charlie,9988776655,Wood Art,charlie@example.com,newcharlie123

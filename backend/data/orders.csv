@@ -1,0 +1,9 @@
+id,sellerId,productId,buyer,status
+201,1,101,Customer1,Completed
+202,1,102,Customer2,Pending
+203,1,101,Customer3,Completed
+204,2,103,Customer4,Completed
+205,2,104,Customer5,Pending
+206,3,105,Customer6,Completed
+207,3,106,Customer7,Pending
+208,3,105,Customer8,Completed
