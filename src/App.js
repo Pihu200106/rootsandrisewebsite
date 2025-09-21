@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route, useNavigate } from "react-route
 import "./App.css";
 import banner from "./assets/banner.jpg";
 import logo from "./assets/logo.png";
+import AddVideos from "./pages/AddVideos";
 
 // Separate Landing Pages
 import BuyerLanding from "./pages/BuyerLanding";
@@ -230,6 +231,7 @@ export default function Main() {
         <Route path="/*" element={<App />} />
         <Route path="/buyer" element={<BuyerLanding />} />
         <Route path="/seller" element={<SellerLanding />} />
+         <Route path="/add-videos" element={<AddVideos />} />
       </Routes>
     </Router>
   );
